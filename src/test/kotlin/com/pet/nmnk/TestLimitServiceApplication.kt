@@ -1,4 +1,4 @@
-package com.pet.nmnk.limit_service
+package com.pet.nmnk
 
 import org.springframework.boot.fromApplication
 import org.springframework.boot.with

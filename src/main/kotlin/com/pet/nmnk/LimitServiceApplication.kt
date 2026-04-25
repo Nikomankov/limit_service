@@ -1,4 +1,4 @@
-package com.pet.nmnk.limit_service
+package com.pet.nmnk
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
@@ -7,5 +7,5 @@ import org.springframework.boot.runApplication
 class LimitServiceApplication
 
 fun main(args: Array<String>) {
-	runApplication<LimitServiceApplication>(*args)
+	runApplication<com.pet.nmnk.LimitServiceApplication>(*args)
 }

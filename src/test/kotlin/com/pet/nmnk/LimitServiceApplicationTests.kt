@@ -1,4 +1,4 @@
-package com.pet.nmnk.limit_service
+package com.pet.nmnk
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
